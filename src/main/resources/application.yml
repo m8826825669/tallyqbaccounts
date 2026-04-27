@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/account_hibrid
+    username: postgres
+    password: 12345678
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 9090

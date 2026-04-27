@@ -1,0 +1,1 @@
+ALTER TABLE ledgers ADD COLUMN gst_number VARCHAR(50);
